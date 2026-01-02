@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+yfinance
+ta
+plotly
+scikit-learn
+xgboost
+tensorflow-cpu
+# tensorflow-cpu is smaller and better for free cloud tiers than full tensorflow
